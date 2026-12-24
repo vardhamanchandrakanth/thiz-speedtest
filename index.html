@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080d1c">
+  <meta name="description" content="THIZ Speedtest - Internet speed test">
+  <title>THIZ Speedtest</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+  <script src="https://cdn.jsdelivr.net/gh/librespeed/speedtest@master/speedtest.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="brand"><span>THIZ</span> SPEEDTEST</div>
+      <div class="status"><i></i> READY</div>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">INTERNET PERFORMANCE</p>
+      <h1>Test your connection.</h1>
+      <p class="sub">Simple. Fast. Accurate.</p>
+
+      <div class="gauge">
+        <div class="gauge-inner">
+          <div id="speed" class="speed">0.00</div>
+          <div id="unit" class="unit">Mbps</div>
+          <div id="phase" class="phase">READY TO TEST</div>
+        </div>
+      </div>
+
+      <button id="start">GO</button>
+      <p id="message">Press GO to start your speed test</p>
+    </section>
+
+    <section class="metrics">
+      <div class="metric">
+        <span>↓ DOWNLOAD</span>
+        <strong id="download">—</strong>
+        <small>Mbps</small>
+      </div>
+      <div class="metric">
+        <span>↑ UPLOAD</span>
+        <strong id="upload">—</strong>
+        <small>Mbps</small>
+      </div>
+      <div class="metric">
+        <span>◉ PING</span>
+        <strong id="ping">—</strong>
+        <small>ms</small>
+      </div>
+      <div class="metric">
+        <span>⌁ JITTER</span>
+        <strong id="jitter">—</strong>
+        <small>ms</small>
+      </div>
+    </section>
+
+    <section class="server">
+      <label for="server">TEST SERVER</label>
+      <select id="server"></select>
+      <p id="serverInfo">Select a test server.</p>
+    </section>
+
+    <footer>
+      <span>THIZ NETWORK</span>
+      <span>POWERED BY LIBRESPEED</span>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
